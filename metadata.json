@@ -1,0 +1,8 @@
+{
+  "name": "EcoSphere: Circular Waste Assistant",
+  "description": "An AI-powered application to reduce global waste through intelligent sorting, circularity suggestions, and impact tracking based on the World Bank's 'What a Waste 3.0' report.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
